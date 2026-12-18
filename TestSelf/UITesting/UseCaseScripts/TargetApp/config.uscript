@@ -1,0 +1,20 @@
+import_config_file:$STANDARD
+
+# Path to the executable
+executable:${TEXTTEST_HOME}/runusecase.py
+
+default_interface:console
+
+discard_file_if_empty:errors
+
+full_name:UseCaseScript
+
+use_case_record_mode:GUI
+
+# Test-data script to replay, instead of a StoryText usecase file
+# Should be copied to the sandbox without being listed in copy_test_path
+use_case_script:usecase.py
+
+# No need to involve this functionality 
+# The outer layer will fix things for us anyway
+virtual_display_machine:{CLEAR LIST}
