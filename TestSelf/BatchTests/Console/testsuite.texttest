@@ -73,6 +73,12 @@ RemovePreviousDirs
 # Don't delete things with -keeptmp
 KeeptmpPreviousDirs
 
+# With -keeptmp fail, only the directories of failed tests are kept
+KeeptmpFail
+
+# With -keeptmp fail and no failures, the whole run directory is removed
+KeeptmpFailAllSucceeded
+
 # Use -keeptmp 0 to delete our own temp files in batch mode, and not clean others
 RemoveTmpDirsAsNormal
 
