@@ -1,0 +1,15 @@
+executable:${TEXTTEST_HOME}/writeperfnumbers.py
+
+default_interface:console
+
+[performance_test_machine]
+performance:any
+
+[performance_logfile]
+performance:output
+
+[performance_logfile_extractor]
+performance:cpu time:
+
+[run_dependent_text]
+output:cpu time
